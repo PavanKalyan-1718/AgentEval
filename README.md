@@ -1,8 +1,10 @@
 # AgentEval
 
+[![CI](https://github.com/PavanKalyan-1718/AgentEval/actions/workflows/test.yml/badge.svg)](https://github.com/PavanKalyan-1718/AgentEval/actions)
+
 Keep booking-policy enforcement outside the model.
 
-**Status: tested local core, not the complete production system described in the brief.**
+**Status: working local implementation. See limitations below.**
 
 ![Implemented architecture](architecture.svg)
 
@@ -20,7 +22,7 @@ npm ci && npm test && npm run eval
 
 Typed request → Policy / budget → Proposal → Human approval → Mock booking.
 
-The small local core isolates correctness invariants before introducing network services. Tests run without cloud accounts or credentials. All sample inputs are synthetic; employer/client code and data are excluded. This repository is an independent portfolio project, not evidence of past employer deployment.
+The small local core isolates correctness invariants before introducing network services. Tests run without cloud accounts or credentials. All sample inputs are synthetic; employer/client code and data are excluded. This repository contains project code, not employer implementation details.
 
 ## Scope still to build
 
